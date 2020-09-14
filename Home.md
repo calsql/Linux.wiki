@@ -1,1 +1,2 @@
-Welcome to the Linux wiki!
+
+https://github.com/calsql/Linux/wiki/Download-Prerequisites
